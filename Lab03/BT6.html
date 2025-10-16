@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <style>
+            a{color: red;font-size: 14px;}
+        </style>
+        <title>Đăng ký mua hoa</title>
+    </head>
+    <body>
+        <h1 style="text-align: center;">ĐĂNG KÝ MUA HOA</h1>
+        <a><b>Quý độc giả hãy điền đầy đủ các thông tin theo yêu cầu để nhận được sản phẩm hoa, cây cảnh ưa thích nhất</b></a>
+        <table>
+            <tr>
+                <td>Họ và tên: </td>
+                <td><input type="text" name="name" required>( * )</td>
+            </tr>
+            <tr>
+                <td>Địa chỉ: </td>
+                <td><input type="text" name="addr" required style="width: 250px;">( * )</td>
+            </tr>
+            <tr>
+                <td>Điện thoại: </td>
+                <td><input type="tel" name="sdt" required style="width: 130px;">( * )</td>
+            </tr>
+            <tr>
+                <td>Email: </td>
+                <td><input type="email" name="mail" required>( * )</td>
+            </tr>
+            <tr>
+                <td>Loại hoa: </td>
+                <td><select style="width: 100px;">
+                    <option value="rose">Hoa hồng</option>
+                </select>
+                Màu: <select>
+                    <option value="red">Đỏ</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td>Số lượng</td>
+                <td><input type="number" name="value" required style="width: 70px;">( * )</td>
+            </tr>
+            <tr>
+                <td>Đơn vị tính: </td>
+                <td><input type="radio" name="nhanh">Nhánh<input type="radio" name="bo">Bó<input type="radio" name="chau">Chậu</td>
+            </tr>
+            <tr>
+                <td>Thanh toán: </td>
+                <td><input type="radio" name="cash">Tiền mặt <input type="radio" name="pay">Chuyển khoản <input type="radio" name="master">Master card </td>
+            </tr>
+            <tr>
+                <td style="vertical-align: top;">Yêu cầu:</td>
+                <td><textarea name="request" style="width: 200px; height: 70px;"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="button" name="regist" value="Đăng ký"> <input type="button" name="reset" value="Nhập lại"></td>
+            </tr>
+        </table>
+    </body>
+</html>

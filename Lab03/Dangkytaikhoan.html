@@ -1,0 +1,82 @@
+<html>
+    <head>
+        <title>Đăng ký tài khoản</title>
+    </head>
+    <body>
+        <h4>ĐĂNG KÝ TÀI KHOẢN</h4>
+        <style>
+            input{
+                border: 1px solid steelblue;
+            }
+            input::placeholder,textarea::placeholder{
+                vertical-align: top;
+                text-align: left;
+                color: steelblue;
+                resize: none;
+            }
+        </style>
+        <table>
+            <tr>
+                <td><input type="text" name="username" placeholder="Nhập username"></td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="text" name="pass" placeholder="Nhập mật khẩu">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="email" name="mail" placeholder="Nhập địa chỉ email">
+                </td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td>Ngày sinh</td>
+                <td>Giới tính</td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="date" name="date" style="width: 90px;">
+                </td>
+                <td>
+                    <select name="Giới tính" style="width: 80px;">
+                        <option value="nam">Nam</option>
+                        <option value="nu">Nữ</option>
+                    </select>
+                </td>
+            </tr>
+        </table>    
+        <table>
+            <tr>
+                <td>Sở thích</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox">Xem phim</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox">Nghe nhạc</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox">Đọc sách</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox">Du lịch</td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td>Giới thiệu bản thân</td>
+            </tr>
+            <tr>
+                <td><textarea name="self" style="height: 100px;"></textarea></td>
+            </tr>
+        </table>
+        <table cellspacing="10" cellpadding="10">
+            <tr>
+                <td bgcolor="steelblue" style="color: white;">Cancel</td>
+                <td bgcolor="steelblue" style="color: white;">Đăng ký</td>
+            </tr>
+        </table>
+    </body>
+</html>

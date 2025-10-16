@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title>Thông tin thành viên</title>
+    </head>
+    <body>
+        <h1 style="text-align: center;">PHIẾU ĐĂNG KÝ</h1>
+        <table>
+            <tr>
+                <td>Họ và tên:</td>
+                <td><input type="text" name="name" required>( * )</td>
+            </tr>
+            <tr>
+                <td>Địa chỉ: </td>
+                <td><input type="text" name="addr"></td>
+            </tr>
+            <tr>
+                <td>Email: </td>
+                <td><input type="email" name="mail required">( * )</td>
+            </tr>
+            <tr>
+                <td>Giới tính: </td>
+                <td><input type="radio" name="nam">Nam<input type="radio" name="nu">Nữ</td>
+            </tr>
+            <tr>
+                <td>Tuổi: </td>
+                <td><input type="number" name="age" required>( * )</td>
+            </tr>
+            <tr>
+                <td>Sở thích: </td>
+                <td><input type="checkbox" name="sport">Thể thao</td>
+            </tr>
+            <tr><td></td><td><input type="checkbox" name="vanhoc">Văn học</td></tr>
+            <tr><td></td><td><input type="checkbox" name="cntt">Công nghệ thông tin</td></tr>
+            <tr><td></td><td><input type="checkbox" name="lsu">Lịch sử</td></tr>
+            <tr><td></td><td><input type="checkbox" name="game">Game</td></tr>
+            <tr>
+                <td>Chuyên ngành: </td>
+                <td>
+                    <select name="main" style="width: 170px;">
+                        <option value="web">Công nghệ Web</option>
+                        <option value="app">Công nghê phần mềm</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Gửi hình: </td>
+                <td><input type="hidden"><input type="file"></td>
+            </tr>
+            <tr>
+                <td style="vertical-align: top;">Yêu cầu: </td>
+                <td><textarea name="request" style="width: 200px; height: 70px;"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="button" name="send" value="Gửi thông tin"> <input type="button" name="reset" value="Nhập lại"></td>
+            </tr>
+        </table>
+    </body>
+</html>
